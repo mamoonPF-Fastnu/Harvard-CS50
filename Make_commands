@@ -1,0 +1,5 @@
+make filename ---compile
+
+./build/filename--- run
+
+make clean ---clean compiled programs
