@@ -20,4 +20,5 @@ help:
 	$(CC) $(CFLAGS) "$$SOURCE" "$(LIB)" -o "$@"
 
 clean:
-	@find . -maxdepth 1 -type f -executable -delete
+	clean:
+	@find . -maxdepth 1 -type f -executable ! -name 'Makefile' ! -name '*.sh' -delete
